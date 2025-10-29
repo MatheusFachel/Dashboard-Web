@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Suporte | TechHelp</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+    <header class="logo-header">
+        <img src="img/logo.png" alt="Logo TechHelp Solutions" class="header-logo">
+    </header>
+
+    <main class="container">
+        
+        <section class="kpi-container">
+            <div class="kpi-card">
+                <h2>Total de Chamados</h2>
+                <p id="total-chamados">--</p>
+            </div>
+            <div class="kpi-card">
+                <h2>Tempo Médio de Resolução</h2>
+                <p id="tempo-medio">-- min</p>
+            </div>
+            <div class="kpi-card">
+                <h2>Chamados Abertos</h2>
+                <p id="chamados-abertos">--</p>
+            </div>
+            <div class="kpi-card">
+                <h2>Nível de Satisfação (Média)</h2>
+                <p id="satisfacao-media">-- / 5</p>
+            </div>
+        </section>
+
+        <section class="charts-container">
+            <div class="chart-card">
+                <h2>Chamados por Técnico</h2>
+                <canvas id="grafico-tecnicos"></canvas>
+                <p class="insight" id="insight-tecnico">Analisando...</p>
+            </div>
+            <div class="chart-card">
+                <h2>Chamados por Categoria (Motivo)</h2>
+                <canvas id="grafico-categorias"></canvas>
+                <p class="insight" id="insight-categoria">Analisando...</p>
+            </div>
+        </section>
+
+        <section class="table-container">
+            <h2>Detalhes dos Chamados (Status e Satisfação)</h2>
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ID do Chamado</th>
+                            <th>Status</th>
+                            <th>Técnico</th>
+                            <th>Satisfação do Cliente</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tabela-chamados">
+                        </tbody>
+                </table>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Gerado com assistência de IA | Projeto Prático</p>
+    </footer>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.4.1/papaparse.min.js"></script>
+    
+    <script src="script.js"></script>
+</body>
+</html>
